@@ -1,0 +1,37 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Build / salida de Remotion (los renders finales viven en entrega/)
+out/*
+!out/claude-revisame-este-codigo.srt
+!out/guion.md
+dist/
+build/
+*.tsbuildinfo
+
+# Caché de voz por frase (se regenera con scripts/build_audio.py)
+# Nota: public/audio/master.wav SÍ se versiona para que el render en CI no dependa de la red.
+public/audio/beats/
+
+# Entornos
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

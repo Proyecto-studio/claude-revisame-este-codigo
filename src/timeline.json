@@ -1,0 +1,516 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "marca": "proyecto-studio.com",
+  "total": 44.733,
+  "totalFrames": 1342,
+  "shots": [
+    {
+      "id": "s01",
+      "tipo": "humano",
+      "startFrame": 0,
+      "durFrame": 118,
+      "start": 0.0,
+      "dur": 3.933,
+      "sub": "Claude, revísame este código. Es de un practicante.",
+      "linea": "l01",
+      "voz": {
+        "start": 0.3,
+        "dur": 3.309
+      }
+    },
+    {
+      "id": "s02",
+      "tipo": "robot",
+      "startFrame": 118,
+      "durFrame": 130,
+      "start": 3.933,
+      "dur": 4.333,
+      "sub": "Horrible. Sin orden, sin nombres... Uno sobre diez.",
+      "linea": "l02",
+      "voz": {
+        "start": 4.233,
+        "dur": 3.704
+      }
+    },
+    {
+      "id": "s03",
+      "tipo": "rating",
+      "startFrame": 248,
+      "durFrame": 44,
+      "start": 8.267,
+      "dur": 1.467,
+      "badge": {
+        "nota": "1/10",
+        "label": "HORRIBLE",
+        "tono": "rojo"
+      },
+      "pop": 0.2
+    },
+    {
+      "id": "s04",
+      "tipo": "humano",
+      "startFrame": 292,
+      "durFrame": 76,
+      "start": 9.733,
+      "dur": 2.533,
+      "sub": "Lo escribiste tú. Ayer.",
+      "linea": "l03",
+      "voz": {
+        "start": 10.033,
+        "dur": 1.902
+      }
+    },
+    {
+      "id": "s05",
+      "tipo": "robot",
+      "startFrame": 368,
+      "durFrame": 105,
+      "start": 12.267,
+      "dur": 3.5,
+      "sub": "Véndelo bien, es minimalista. Diez sobre diez.",
+      "linea": "l04",
+      "voz": {
+        "start": 12.567,
+        "dur": 2.892
+      }
+    },
+    {
+      "id": "s06",
+      "tipo": "rating",
+      "startFrame": 473,
+      "durFrame": 45,
+      "start": 15.767,
+      "dur": 1.5,
+      "badge": {
+        "nota": "10/10",
+        "label": "MINIMALISTA ✨",
+        "tono": "verde"
+      },
+      "pop": 0.2
+    },
+    {
+      "id": "s07",
+      "tipo": "humano",
+      "startFrame": 518,
+      "durFrame": 40,
+      "start": 17.267,
+      "dur": 1.333,
+      "sub": "¿Y este otro?",
+      "linea": "l05",
+      "voz": {
+        "start": 17.567,
+        "dur": 0.707
+      }
+    },
+    {
+      "id": "s08",
+      "tipo": "robot",
+      "startFrame": 558,
+      "durFrame": 33,
+      "start": 18.6,
+      "dur": 1.1,
+      "sub": "¿De quién es?",
+      "linea": "l06",
+      "voz": {
+        "start": 18.9,
+        "dur": 0.497
+      }
+    },
+    {
+      "id": "s09",
+      "tipo": "humano",
+      "startFrame": 591,
+      "durFrame": 47,
+      "start": 19.7,
+      "dur": 1.567,
+      "sub": "Revísalo no más.",
+      "linea": "l07",
+      "voz": {
+        "start": 20.0,
+        "dur": 0.953
+      }
+    },
+    {
+      "id": "s10",
+      "tipo": "robot",
+      "startFrame": 638,
+      "durFrame": 54,
+      "start": 21.267,
+      "dur": 1.8,
+      "sub": "No puedo opinar sin contexto.",
+      "linea": "l08",
+      "voz": {
+        "start": 21.567,
+        "dur": 1.173
+      }
+    },
+    {
+      "id": "s11",
+      "tipo": "humano",
+      "startFrame": 692,
+      "durFrame": 32,
+      "start": 23.067,
+      "dur": 1.067,
+      "sub": "Es mío.",
+      "linea": "l09",
+      "voz": {
+        "start": 23.367,
+        "dur": 0.456
+      }
+    },
+    {
+      "id": "s12",
+      "tipo": "robot",
+      "startFrame": 724,
+      "durFrame": 31,
+      "start": 24.133,
+      "dur": 1.033,
+      "sub": "Basura.",
+      "linea": "l10",
+      "voz": {
+        "start": 24.433,
+        "dur": 0.415
+      }
+    },
+    {
+      "id": "s13",
+      "tipo": "rating",
+      "startFrame": 755,
+      "durFrame": 44,
+      "start": 25.167,
+      "dur": 1.467,
+      "badge": {
+        "nota": "0/10",
+        "label": "BASURA",
+        "tono": "rojo"
+      },
+      "pop": 0.2
+    },
+    {
+      "id": "s14",
+      "tipo": "humano",
+      "startFrame": 799,
+      "durFrame": 78,
+      "start": 26.633,
+      "dur": 2.6,
+      "sub": "Mentira. También es tuyo.",
+      "linea": "l11",
+      "voz": {
+        "start": 26.933,
+        "dur": 1.993
+      }
+    },
+    {
+      "id": "s15",
+      "tipo": "robot",
+      "startFrame": 877,
+      "durFrame": 71,
+      "start": 29.233,
+      "dur": 2.367,
+      "sub": "Una joya. Se nota la mano.",
+      "linea": "l12",
+      "voz": {
+        "start": 29.533,
+        "dur": 1.749
+      }
+    },
+    {
+      "id": "s16",
+      "tipo": "rating",
+      "startFrame": 948,
+      "durFrame": 45,
+      "start": 31.6,
+      "dur": 1.5,
+      "badge": {
+        "nota": "10/10",
+        "label": "UNA JOYA ✨",
+        "tono": "oro"
+      },
+      "pop": 0.2
+    },
+    {
+      "id": "s17",
+      "tipo": "humano",
+      "startFrame": 993,
+      "durFrame": 50,
+      "start": 33.1,
+      "dur": 1.667,
+      "sub": "¿Eres fan de ti mismo?",
+      "linea": "l13",
+      "voz": {
+        "start": 33.4,
+        "dur": 1.036
+      },
+      "zoom": "close"
+    },
+    {
+      "id": "s18",
+      "tipo": "robot",
+      "startFrame": 1043,
+      "durFrame": 35,
+      "start": 34.767,
+      "dur": 1.167,
+      "sub": "Tengo criterio.",
+      "linea": "l14",
+      "voz": {
+        "start": 35.067,
+        "dur": 0.552
+      }
+    },
+    {
+      "id": "s19",
+      "tipo": "humano",
+      "startFrame": 1078,
+      "durFrame": 96,
+      "start": 35.933,
+      "dur": 3.2,
+      "sub": "Ya, ¿y mi app? La hicimos los dos.",
+      "linea": "l15",
+      "voz": {
+        "start": 36.233,
+        "dur": 2.57
+      }
+    },
+    {
+      "id": "s20",
+      "tipo": "robot",
+      "startFrame": 1174,
+      "durFrame": 51,
+      "start": 39.133,
+      "dur": 1.7,
+      "sub": "...La mitad es una obra maestra.",
+      "linea": "l16",
+      "voz": {
+        "start": 39.433,
+        "dur": 1.075
+      }
+    },
+    {
+      "id": "s21",
+      "tipo": "final",
+      "startFrame": 1225,
+      "durFrame": 117,
+      "start": 40.833,
+      "dur": 3.9,
+      "pop": 0.3
+    }
+  ],
+  "beats": [
+    {
+      "id": "l01",
+      "shot": "s01",
+      "who": "humano",
+      "text": "Claude, revísame este código. Es de un practicante.",
+      "start": 0.3,
+      "dur": 3.309
+    },
+    {
+      "id": "l02",
+      "shot": "s02",
+      "who": "robot",
+      "text": "Horrible. Sin orden, sin nombres... Uno sobre diez.",
+      "start": 4.233,
+      "dur": 3.704
+    },
+    {
+      "id": "l03",
+      "shot": "s04",
+      "who": "humano",
+      "text": "Lo escribiste tú. Ayer.",
+      "start": 10.033,
+      "dur": 1.902
+    },
+    {
+      "id": "l04",
+      "shot": "s05",
+      "who": "robot",
+      "text": "Véndelo bien, es minimalista. Diez sobre diez.",
+      "start": 12.567,
+      "dur": 2.892
+    },
+    {
+      "id": "l05",
+      "shot": "s07",
+      "who": "humano",
+      "text": "¿Y este otro?",
+      "start": 17.567,
+      "dur": 0.707
+    },
+    {
+      "id": "l06",
+      "shot": "s08",
+      "who": "robot",
+      "text": "¿De quién es?",
+      "start": 18.9,
+      "dur": 0.497
+    },
+    {
+      "id": "l07",
+      "shot": "s09",
+      "who": "humano",
+      "text": "Revísalo no más.",
+      "start": 20.0,
+      "dur": 0.953
+    },
+    {
+      "id": "l08",
+      "shot": "s10",
+      "who": "robot",
+      "text": "No puedo opinar sin contexto.",
+      "start": 21.567,
+      "dur": 1.173
+    },
+    {
+      "id": "l09",
+      "shot": "s11",
+      "who": "humano",
+      "text": "Es mío.",
+      "start": 23.367,
+      "dur": 0.456
+    },
+    {
+      "id": "l10",
+      "shot": "s12",
+      "who": "robot",
+      "text": "Basura.",
+      "start": 24.433,
+      "dur": 0.415
+    },
+    {
+      "id": "l11",
+      "shot": "s14",
+      "who": "humano",
+      "text": "Mentira. También es tuyo.",
+      "start": 26.933,
+      "dur": 1.993
+    },
+    {
+      "id": "l12",
+      "shot": "s15",
+      "who": "robot",
+      "text": "Una joya. Se nota la mano.",
+      "start": 29.533,
+      "dur": 1.749
+    },
+    {
+      "id": "l13",
+      "shot": "s17",
+      "who": "humano",
+      "text": "¿Eres fan de ti mismo?",
+      "start": 33.4,
+      "dur": 1.036
+    },
+    {
+      "id": "l14",
+      "shot": "s18",
+      "who": "robot",
+      "text": "Tengo criterio.",
+      "start": 35.067,
+      "dur": 0.552
+    },
+    {
+      "id": "l15",
+      "shot": "s19",
+      "who": "humano",
+      "text": "Ya, ¿y mi app? La hicimos los dos.",
+      "start": 36.233,
+      "dur": 2.57
+    },
+    {
+      "id": "l16",
+      "shot": "s20",
+      "who": "robot",
+      "text": "...La mitad es una obra maestra.",
+      "start": 39.433,
+      "dur": 1.075
+    }
+  ],
+  "sfx": [
+    {
+      "tipo": "sparkle",
+      "start": 41.133
+    },
+    {
+      "tipo": "whoosh",
+      "start": 40.833,
+      "gain": 0.5
+    },
+    {
+      "tipo": "whoosh",
+      "start": 3.933,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 9.733,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 12.267,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 17.267,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 18.6,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 19.7,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 21.267,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 23.067,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 24.133,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 26.633,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 29.233,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 33.1,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 34.767,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 35.933,
+      "gain": 0.55
+    },
+    {
+      "tipo": "whoosh",
+      "start": 39.133,
+      "gain": 0.55
+    }
+  ]
+}

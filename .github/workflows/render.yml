@@ -1,0 +1,66 @@
+name: Render short
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      # Si los secretos no existen quedan vacíos y el paso de Telegram se omite.
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci --legacy-peer-deps --no-audit --no-fund
+
+      - name: Asegurar navegador de Remotion
+        run: npx remotion browser ensure || true
+
+      - name: Render (1080×1920, 30 fps)
+        run: |
+          mkdir -p entrega
+          npx remotion render src/index.ts claude-short out/claude-short.mp4 \
+            --gl=swangle --concurrency=2 --crf=18
+          cp out/claude-short.mp4 entrega/claude-revisame-este-codigo.mp4
+
+      - name: Póster y subtítulos
+        run: |
+          npx remotion still src/index.ts claude-short entrega/poster.jpg \
+            --frame=40 --gl=swangle || true
+          cp out/claude-revisame-este-codigo.srt entrega/ || true
+
+      - name: Subir artefactos
+        uses: actions/upload-artifact@v4
+        with:
+          name: claude-revisame-este-codigo
+          path: |
+            out/claude-short.mp4
+            entrega/poster.jpg
+            entrega/claude-revisame-este-codigo.srt
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Aviso opcional por Telegram
+        if: ${{ env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHAT_ID != '' }}
+        run: |
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendVideo" \
+            -F chat_id="${TELEGRAM_CHAT_ID}" \
+            -F video="@entrega/claude-revisame-este-codigo.mp4" \
+            -F caption="🎬 Claude, revísame este código · nuevo render en ${GITHUB_REPOSITORY}" || true

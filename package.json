@@ -1,0 +1,31 @@
+{
+  "name": "claude-revisame-este-codigo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Short vertical low-poly 3D (Remotion + Three.js): Claude puntúa tu código. Recreación animada con TTS, subtítulos y render automático.",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "tsc",
+    "audio": "python scripts/build_audio.py",
+    "audio:force": "python scripts/build_audio.py --force",
+    "render": "remotion render src/index.ts claude-short out/claude-short.mp4 --gl=swangle --concurrency=2 --crf=18",
+    "render:fast": "remotion render src/index.ts claude-short out/claude-short-576.mp4 --gl=swangle --scale=0.5333 --concurrency=2 --crf=22",
+    "poster": "remotion still src/index.ts claude-short out/poster.jpg --frame=40 --gl=swangle"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.130",
+    "@remotion/three": "^4.0.130",
+    "three": "^0.170.0",
+    "@react-three/fiber": "^8.16.0",
+    "@react-three/drei": "^9.105.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.170.0",
+    "@remotion/cli": "^4.0.130"
+  }
+}
