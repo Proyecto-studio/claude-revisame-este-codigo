@@ -84,9 +84,18 @@ npm run render         # 1080×1920 final → out/claude-short.mp4
 npm run poster         # still en out/poster.jpg
 ```
 
-En Windows sin GPU el render usa `--gl=swangle` (render por software con ANGLE).
-El render completo a 1080×1920 con `--concurrency=2` puede tardar bastante; para
-publicar en redes el máster de `entrega/` ya está generado.
+En Windows sin GPU dedicada conviene `--gl=angle` (usa D3D11/ANGLE y va ~3× más
+rápido que `swangle` en esta máquina): el render completo a 1080×1920 tardó ~25 min
+con `--concurrency=2`. Para evitar re-bundle en cada prueba:
+
+```bash
+npx remotion bundle src/index.ts --out-dir=out/bundle
+npx remotion render out/bundle claude-short out/claude-short.mp4 --gl=angle --concurrency=2 --crf=18
+```
+
+El máster de `entrega/` ya está generado: 1080×1920, 30 fps, 1342 frames
+(44,7 s), H.264 + AAC, ~94 MB. En GitHub Actions se usa `swangle`, que funciona
+sin GPU en los runners de Linux.
 
 ## Cómo funciona la animación
 
