@@ -122,7 +122,28 @@ sin GPU en los runners de Linux.
 1. Instala dependencias y el navegador de Remotion.
 2. Renderiza `claude-short` a 1080×1920 con `--gl=swangle`.
 3. Genera el póster y sube el artefacto `claude-revisame-este-codigo` (vídeo, póster y SRT).
-4. Opcional: si defines los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, envía el vídeo por Telegram.
+4. Opcional: si defines los secretos `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID`, crea una copia
+   ligera de 720×1280 (la API de bots de Telegram solo admite 50 MB) y la envía al chat.
+
+### Enviar a Telegram
+
+El paso de Telegram se omite si el repositorio no tiene los secretos. Para activarlo:
+
+1. **Settings → Secrets and variables → Actions → New repository secret**.
+2. Crea `TELEGRAM_BOT_TOKEN` con el token de tu bot (BotFather) y `TELEGRAM_CHAT_ID` con tu chat.
+3. Ejecuta el workflow a mano (*Actions → Render short → Run workflow*) o haz un push a `main`.
+
+El vídeo final de `entrega/` (94 MB) no se puede enviar con la API de bots; el workflow
+genera `out/telegram.mp4` a 720×1280 y ~3,5 MB, con el póster como miniatura.
+Para enviarlo desde tu PC con un token local:
+
+```powershell
+curl.exe -X POST "https://api.telegram.org/bot$env:TELEGRAM_BOT_TOKEN/sendVideo" `
+  -F "chat_id=$env:TELEGRAM_CHAT_ID" `
+  -F "video=@entrega/claude-revisame-este-codigo-telegram.mp4" `
+  -F "caption=Claude, revísame este código · Proyecto Studio" `
+  -F "supports_streaming=true" -F "duration=45"
+```
 
 ## Créditos
 

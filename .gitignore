@@ -14,6 +14,7 @@ build/
 # Caché de voz por frase (se regenera con scripts/build_audio.py)
 # Nota: public/audio/master.wav SÍ se versiona para que el render en CI no dependa de la red.
 public/audio/beats/
+entrega/*-telegram.mp4
 
 # Entornos
 .env
