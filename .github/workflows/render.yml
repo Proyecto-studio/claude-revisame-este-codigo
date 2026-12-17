@@ -59,7 +59,7 @@ jobs:
 
       - name: Copia ligera para Telegram (<50 MB)
         run: |
-          ffmpeg -y -i entrega/claude-revisame-este-codigo.mp4 \
+          npx remotion ffmpeg -y -i entrega/claude-revisame-este-codigo.mp4 \
             -vf "scale=720:1280:flags=lanczos" \
             -c:v libx264 -preset medium -crf 27 -maxrate 4M -bufsize 8M \
             -c:a aac -b:a 128k -movflags +faststart \
